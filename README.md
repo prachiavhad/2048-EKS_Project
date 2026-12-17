@@ -557,8 +557,6 @@ Before using the EKS manifest, configure an accessible container image, correct 
 
 ---
 
-## Key Learnings
-
 Through this project, I gained practical experience in:
 
 - Containerizing a web application using Docker.
