@@ -583,8 +583,6 @@ The application source includes its original license. Refer to `app/LICENSE` for
 
 ---
 
-## Author
-
 **Prachi Avhad**
 
 GitHub: https://github.com/prachiavhad
